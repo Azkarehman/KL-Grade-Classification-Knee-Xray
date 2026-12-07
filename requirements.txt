@@ -1,0 +1,12 @@
+tensorflow>=2.3,<2.11
+keras
+numpy
+pandas
+opencv-python
+Pillow
+scikit-learn
+matplotlib
+seaborn
+tqdm
+absl-py
+jupyter
