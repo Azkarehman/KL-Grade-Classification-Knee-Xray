@@ -129,8 +129,8 @@ A hierarchical (coarse-to-fine) approach built on a convolutional autoencoder. E
 ## Getting started
 
 ```bash
-git clone https://github.com/Azkarehman/-KL-Grade-Classification-in-Knee-Xray-Images-.git
-cd -KL-Grade-Classification-in-Knee-Xray-Images-
+git clone https://github.com/Azkarehman/KL-Grade-Classification-Knee-Xray.git
+cd KL-Grade-Classification-Knee-Xray
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
